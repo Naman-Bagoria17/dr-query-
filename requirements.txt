@@ -9,4 +9,6 @@ langchain-openai==0.3.24
 langchain-community==0.3.26
 ipykernel
 gunicorn==23.0.0
+optimum
+onnxruntime
 -e .
