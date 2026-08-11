@@ -4,6 +4,8 @@ Dr. Query is a production-grade, conversational Retrieval-Augmented Generation (
 
 It enforces a strict privacy-first model, requiring users to input their own OpenAI API key which is processed in volatile memory only.
 
+[Live Demo](https://dr-query.streamlit.app)
+
 ---
 
 ## Key Features
